@@ -27,4 +27,4 @@ As you can see, even setting a basic alarm is almost a Herculean effort, so it w
 `import { AlarmManager } from 'react-native'`
 `AlarmManager.setExact(12, 45, 2)`
 `AlarmManager.setInexactRepeating(12, 45, 5)`
-Let me know if I can help in anyway. For more info on AlarmManager, you can visit Android docs .
+Let me know if I can help in anyway. For more info on AlarmManager, you can visit Android docs [Here](https://developer.android.com/reference/android/app/AlarmManager.html) .
